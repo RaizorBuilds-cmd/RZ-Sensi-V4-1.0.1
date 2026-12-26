@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">RZ Sensi v4</string>
+    <string name="app_version_badge">v4</string>
+    <string name="app_tagline">Hardware &amp; Sensitivity Calibration</string>
+
+    <!-- Navigation -->
+    <string name="nav_calibrate">Calibrate</string>
+    <string name="nav_crosshair">Crosshair</string>
+    <string name="nav_launch">Launch</string>
+
+    <!-- Status Pill -->
+    <string name="status_overlay_active">AIM LIVE</string>
+    <string name="status_overlay_off">AIM OFF</string>
+
+    <!-- Calibrate Screen -->
+    <string name="section_buffer_control">Logger Buffer Size Control</string>
+    <string name="section_buffer_subtitle">Dynamic calculation from Sensitivity, DPI, or both</string>
+    <string name="mode_from_sensi">Sensi → DPI</string>
+    <string name="mode_from_dpi">DPI → Sensi</string>
+    <string name="mode_both">Both → Buffer</string>
+    <string name="scale_100">0–100</string>
+    <string name="scale_200">0–200</string>
+    <string name="label_general_sensi">General Sensitivity</string>
+    <string name="label_red_dot_sensi">Red Dot Sensitivity</string>
+    <string name="label_device_dpi">Device DPI (Smallest Width)</string>
+    <string name="label_optimal_buffer">Optimal Logger Buffer</string>
+    <string name="label_computed_dpi">Recommended DPI</string>
+    <string name="label_computed_sensi">Recommended Sensi</string>
+    <string name="label_effective_edpi">Response Index</string>
+    <string name="label_scope_breakdown">Full Sensitivity &amp; Control Profile</string>
+    <string name="label_presets">Quick Pro Presets</string>
+    <string name="label_playstyle">Playstyle Profile</string>
+    <string name="label_fire_button_size">Fire Button Size</string>
+    <string name="label_device_analysis">Device &amp; Display Analysis</string>
+    <string name="label_manual_override">Manual Override</string>
+    <string name="label_override_base_dpi">Base Smallest Width (DPI)</string>
+    <string name="label_override_refresh_rate">Refresh Rate (Hz)</string>
+    <string name="label_safe_dpi_ceiling">Safe Max DPI</string>
+    <string name="btn_rescan_hardware">Rescan</string>
+    <string name="btn_scan_device">Scan Device</string>
+    <string name="btn_scan_short">Scan</string>
+    <string name="label_hardware_tweaks">Required Headshot Tweaks</string>
+    <string name="label_aligned_summary">Aligned Output</string>
+    <string name="msg_hardware_rescanned">Device scanned — default &amp; host DPI synced</string>
+    <string name="label_headshot_analysis">Profile Tuning</string>
+    <string name="label_headshot_analysis_sub">Computes sensitivity, DPI &amp; buffer from device specs</string>
+    <string name="btn_run_analysis">Compute Profile</string>
+    <string name="btn_reanalyze">Recompute</string>
+    <string name="btn_apply_analysis">Apply Profile</string>
+    <string name="label_custom_section_dpi">Custom DPI</string>
+    <string name="btn_reset_auto">Auto</string>
+    <string name="msg_analysis_applied">Recommended headshot profile applied</string>
+    <string name="btn_copy_profile">Copy Profile</string>
+    <string name="btn_dev_options">Developer Options</string>
+    <string name="msg_profile_copied">Full profile copied to clipboard</string>
+    <string name="msg_dev_options_fallback">Open Settings → System → Developer Options</string>
+    <string name="note_dev_options">Note: Android requires applying DPI and Logger Buffer Size manually inside Developer Options.</string>
+
+    <!-- Crosshair Screen -->
+    <string name="section_crosshair_studio">Dynamic Crosshair Overlay</string>
+    <string name="section_crosshair_subtitle">Center-aligned reticle engineered for Battle Royale</string>
+    <string name="btn_enable_overlay">Enable Floating Overlay</string>
+    <string name="btn_disable_overlay">Stop Floating Overlay</string>
+    <string name="btn_grant_permission">Grant Overlay Permission</string>
+    <string name="btn_fullscreen_preview">Fullscreen Check</string>
+    <string name="btn_reset_center">Reset Center</string>
+    <string name="overlay_perm_title">Display Over Other Apps Required</string>
+    <string name="overlay_perm_body">Allow RZ Sensi to draw a non-blocking, touch-through reticle on top of your games. All game taps pass right through.</string>
+    <string name="label_reticle_style">Reticle Style</string>
+    <string name="label_reticle_color">Color Palette</string>
+    <string name="label_reticle_size">Size</string>
+    <string name="label_reticle_thickness">Thickness</string>
+    <string name="label_reticle_gap">Center Gap</string>
+    <string name="label_reticle_opacity">Opacity</string>
+    <string name="label_reticle_outline">Contrast Outline</string>
+    <string name="label_reticle_rotate">Rotate 45° (X-Style)</string>
+    <string name="label_center_calibration">Center Calibration Offset</string>
+    <string name="label_preview_hint">Simulated Dusk Terrain • Exact Center</string>
+    <string name="label_preview_close_hint">Tap anywhere to exit fullscreen calibration</string>
+    <string name="overlay_notification_channel">Crosshair Overlay</string>
+    <string name="overlay_notification_title">RZ Sensi Crosshair Active</string>
+    <string name="overlay_notification_text">Centered aiming reticle is running over your screen.</string>
+    <string name="overlay_notification_stop">Stop</string>
+
+    <!-- Launchers -->
+    <string name="section_quick_launch">Quick Launchers</string>
+    <string name="section_launch_hub">Game Launch Hub</string>
+    <string name="section_launch_subtitle">Launch directly with your calibrated setup</string>
+    <string name="game_ff_name">Free Fire</string>
+    <string name="game_ff_subtitle">Classic Battle Royale • 60 FPS</string>
+    <string name="game_ff_max_name">Free Fire MAX</string>
+    <string name="game_ff_max_subtitle">Ultra HD Graphics • High Refresh</string>
+    <string name="status_installed">Installed</string>
+    <string name="status_not_installed">Not Installed</string>
+    <string name="btn_launch_game">Launch</string>
+    <string name="btn_get_game">Install</string>
+    <string name="label_auto_overlay">Auto-enable crosshair on launch</string>
+    <string name="label_prelaunch_checklist">Active Calibration Summary</string>
+    <string name="msg_game_launch_failed">Unable to launch app on this device</string>
+</resources>

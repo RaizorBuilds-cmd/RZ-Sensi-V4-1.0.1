@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rz_obsidian_bg">#FF0E1013</color>
+    <color name="rz_cyan">#FFE4EAF2</color>
+    <color name="rz_ember">#FFE54835</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

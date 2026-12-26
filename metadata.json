@@ -1,0 +1,6 @@
+{
+  "name": "RZ Sensi v4",
+  "description": "Precision sensitivity, DPI, and logger buffer size calibration utility with a customizable crosshair overlay and Free Fire game launchers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
