@@ -1,4 +1,4 @@
-name: Build APK
+name: RZ Sensi V4
 
 on:
   workflow_dispatch:
@@ -17,6 +17,10 @@ jobs:
         java-version: '17'
         distribution: 'temurin'
 
+    - name: Generate debug keystore
+      run: |
+        keytool -genkey -v -keystore debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
+
     - name: Grant execute permission for gradlew
       run: chmod +x gradlew
 
@@ -26,5 +30,5 @@ jobs:
     - name: Upload APK
       uses: actions/upload-artifact@v4
       with:
-        name: app-debug
+        name: RZ-Sensi-V4
         path: app/build/outputs/apk/debug/app-debug.apk
